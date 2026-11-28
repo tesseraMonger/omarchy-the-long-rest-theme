@@ -1,0 +1,38 @@
+# The Long Rest — DnD theme for the living room
+# Palette: Candlelit Library (Wallhaven 4325g6 ♥60, 1jwoqv ♥49, exg3xk ♥95)
+# Mood: книги, свечи, тёплый мед и дымный шоколад — поверх осенних руин
+# Wallpaper anchors: #E8DCD2 #BEA29D #A0541E #22130D
+# Order: background (lightest) -> foreground (darkest), accent = readable mid tone.
+
+mode = "light"
+
+accent = "#A0541E"
+selection = "#dcc5b3"
+muted = "#83756e"
+
+background = "#E8DCD2"
+dark_background = "#dacec4"
+darker_background = "#ccc0b6"
+lighter_background = "#e0d4ca"
+
+foreground = "#22130D"
+dark_foreground = "#6e6159"
+light_foreground = "#52443d"
+bright_foreground = "#22130D"
+
+red = "#b42222"
+yellow = "#6b5a14"
+green = "#146b26"
+cyan = "#14666b"
+blue = "#2258b4"
+magenta = "#a71f91"
+orange = "#854b19"
+brown = "#92471b"
+
+bright_red = "#d32222"
+bright_yellow = "#786411"
+bright_green = "#1a7a2e"
+bright_cyan = "#177278"
+bright_blue = "#1b61da"
+bright_magenta = "#bc24a4"
+icon_mark = "#A0541E"
