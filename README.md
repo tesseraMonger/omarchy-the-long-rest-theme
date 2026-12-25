@@ -34,4 +34,5 @@ omarchy theme install https://github.com/tesseraMonger/omarchy-the-long-rest-the
 ## Notes
 
 - Wallpapers are from Wallhaven (Top, General, SFW, at least 1920×1080) and resized for the theme.
+- Theme files are [MIT-licensed](LICENSE); wallpaper sources are listed in [CREDITS.md](CREDITS.md).
 - Palette checked with `omarchy theme check`.
